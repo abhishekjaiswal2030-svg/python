@@ -3,20 +3,20 @@
 # Even Odd
 def even_odd(N):
  if N%2==0:
-    print('even')
+    return(N,':even')
  else:
-    print('odd')
+    return (N,':odd')
 
 #---------------------------------------------------#
 
 # Positive Negative Zero
 def check_num(N):
  if N>0:
-    print('positive')
+    return(N,':positive')
  elif N<0:
-    print('negative')
+    return('N,:negative')
  else:
-  print('zero')
+    return(N,':zero')
 
 #---------------------------------------------------#
 
@@ -83,6 +83,15 @@ def count_digits(number):
     return count
 
 #---------------------------------------------------#
+
+#leap year
+
+def leap_year(N):
+   if (N % 4 == 0 and N % 100 != 0) or (N % 400 == 0):
+      return leap_year
+   else:
+      return 'Not_leap_year'
+
 #---------------------------------------------------#
 #---------------------------------------------------#
 #---------------------------------------------------#
