@@ -1,4 +1,5 @@
 class student:
+    print("----All Id----")
     def __init__(self,roll_no,name,course,semster,year,math,english,computer,physics,hindi):
         self.roll_no=roll_no
         self.name=name 
@@ -13,9 +14,9 @@ class student:
     def s_roll_number(self):
         print('Roll Number: ',self.roll_no)
     def s_name(self):
-        print('Student Name: ',self.name)
+        print('Student Name: ',self.name.title())
     def s_course(self):
-        print('Course: ',self.course)
+        print('Course: ',self.course.upper())
     def s_semster(self):
         print('Semster: ',self.semster)
     def s_year(self):
@@ -72,8 +73,12 @@ class student:
         self.s_pct()
         self.s_pass_fail()
         self.s_grade()
-      
-student_1=student(101,"abhishek","b.com",6,2026,90,70,74,50,80)
+    def all_reports(student):
+        for s in student:
+            s.Report_Card()
+            print('-'*30)
+
+# student_1=student(101,"abhishek","b.com",6,2026,90,70,74,50,80)
 # student_1.s_year()
 # student_1.s_course()
 # student_1.s_computer()
@@ -81,4 +86,10 @@ student_1=student(101,"abhishek","b.com",6,2026,90,70,74,50,80)
 # student_1.s_pct()
 # student_1.s_grade()
 # student_1.s_pass_fail()
-student_1.Report_Card()
+# student_1.Report_Card()
+
+student_data=[student(101,"Abhishek","B.com",6,2026,90,70,74,50,80),student(102,"Divanshu","b.a.",6,2026,90,95,85,70,80),student(103,"Himanshu","b.a",6,2026,60,70,74,80,88)]
+student_data[1].Report_Card()
+student.all_reports(student_data)
+student_data_1=[student(104,"saurabh","M.ba.",6,2026,59,78,94,70,80),student(105,"akash","b.a",6,2026,30,55,25,20,20),student(103,"shikha","b.a",6,2026,80,85,64,90,98)]
+student.all_reports(student_data_1)
