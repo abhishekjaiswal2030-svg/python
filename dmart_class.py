@@ -21,15 +21,6 @@ class DMart:
 user = DMart(101, "abhishek", 10000)
 user.discount(500)
 
-
-
-
-
-
-
-
-
-
 # self.u_input_1=int(input())
 #             self.u_input_2=int(input())
 #             self.u_input_3=int(input())
