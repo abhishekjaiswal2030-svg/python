@@ -24,12 +24,14 @@
 # c=a+b
 # print('abhishek a',a)
 # print('a+b=',c)
-i="abhi"
-s=2
-print('2*',i,'=',s)
-print(f'2*{i}={s}')
-try:
-    a=int(input('enter number:'))
-except Exception as e:
-    print(e)
-print('===================================================')
+# i="abhi"
+# s=2
+# print('2*',i,'=',s)
+# print(f'2*{i}={s}')
+# try:
+#     a=int(input('enter number:'))
+# except Exception as e:
+#     print(e)
+# print('===================================================')
+
+
