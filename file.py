@@ -23,7 +23,7 @@ for j in range(1,11):
     for i in range(1,11):
         file.write(f'{j}*{i}={j*i}\n')
 
-
+file.close()
 
 
 # f=open('i_file(1).py','w')
