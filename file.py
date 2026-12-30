@@ -18,5 +18,25 @@
 file=open('i_file(1).py','a')
 # file.write(f'input={d}\n')
 # file.write(f'total_line={c}\n')
-for i in range(1,11):
-    file.write(f'2*{i}={2*i}\n')
+
+for j in range(1,11):
+    for i in range(1,11):
+        file.write(f'{j}*{i}={j*i}\n')
+
+
+
+
+# f=open('i_file(1).py','w')
+# a=int(input(':::::'))
+# b=int(input(':::::'))
+# # f.write("abhisherk")
+# # f.write('a=',a)
+# f.write(f'\na={a}\n')
+# f.write(f'b={b}\n')
+# c=a+b
+# print(':::::',c)
+# f.write(f'c=a+b\n=={c}\n')
+# for i in range(1,11):
+#     print(f'2 * {i} = {i*2}')
+#     f.write(f'2 * {i} = {i*2}\n')
+
