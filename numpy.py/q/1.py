@@ -69,6 +69,9 @@ print(a.std())
 print(c.sum(axis=0))
 print(c.sum(axis=1))
 
-# 
+# 18. What is broadcasting in NumPy? Explain how broadcasting works when performing operations between arrays of different shapes.
+print(c+np.array([10,10,10,10]))
 
-
+# 19. Explain the reshape() function. Write a program to convert a 1D array of 12 elements into a 2D array of 3 rows and 4 columns.
+l=np.array([1,2,3,4,5,6,7,8,9,10,11,12])
+print(l.reshape(3,4))
